@@ -1,0 +1,70 @@
+[
+ {
+  "name": "baseline_stellar_core",
+  "columns": [
+   "teff",
+   "logg",
+   "feh",
+   "radius"
+  ],
+  "diagnostic": false
+ },
+ {
+  "name": "stellar_core_plus_mass",
+  "columns": [
+   "teff",
+   "logg",
+   "feh",
+   "radius",
+   "mass"
+  ],
+  "diagnostic": false
+ },
+ {
+  "name": "stellar_core_plus_density",
+  "columns": [
+   "teff",
+   "logg",
+   "feh",
+   "radius",
+   "dens"
+  ],
+  "diagnostic": false
+ },
+ {
+  "name": "stellar_extended",
+  "columns": [
+   "teff",
+   "logg",
+   "feh",
+   "radius",
+   "mass",
+   "dens"
+  ],
+  "diagnostic": false
+ },
+ {
+  "name": "stellar_extended_with_uncertainties",
+  "columns": [
+   "teff",
+   "logg",
+   "feh",
+   "radius",
+   "mass",
+   "dens",
+   "teff_err1",
+   "teff_err2",
+   "logg_err1",
+   "logg_err2",
+   "feh_err1",
+   "feh_err2",
+   "radius_err1",
+   "radius_err2",
+   "mass_err1",
+   "mass_err2",
+   "dens_err1",
+   "dens_err2"
+  ],
+  "diagnostic": true
+ }
+]
